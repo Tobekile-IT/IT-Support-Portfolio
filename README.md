@@ -819,7 +819,9 @@ Used for:
 - Windows troubleshooting
 - Client/server connectivity testing
 
----
+---Automation & Windows Server Labs
+
+• Windows Server Lab 01: PowerShell Bulk User Provisioning – Automated Active Directory employee onboarding from an HR CSV file (corp.local), complete with duplicate account prevention, security group assignment (GG_IT_Users, GG_HR_Users), error handling, and timestamped compliance audit logging.
 
 # ✅ Completed Windows Home Lab Projects
 
