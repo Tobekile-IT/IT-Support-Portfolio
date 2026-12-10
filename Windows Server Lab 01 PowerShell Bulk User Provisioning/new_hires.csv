@@ -1,0 +1,5 @@
+FirstName,LastName,Username,Department,JobTitle,OUPath,GroupName
+Sipho,Ndlovu,s.ndlovu,IT,Junior Systems Administrator,"OU=IT,DC=corp,DC=local",GG_IT_Users
+Amina,Patel,a.patel,HR,HR Coordinator,"OU=HR,DC=corp,DC=local",GG_HR_Users
+Thabo,Mokoena,t.mokoena,IT,Help Desk Technician,"OU=IT,DC=corp,DC=local",GG_IT_Users
+Sipho,Ndlovu,s.ndlovu,IT,Junior Systems Administrator,"OU=IT,DC=corp,DC=local",GG_IT_Users
